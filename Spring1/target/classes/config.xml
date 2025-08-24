@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--we using setter injection-->
+   <!-- preemptive type-->
+    <bean id="Student1" class="org.example.Student">
+        <property name="studentId" value="4587"/>
+        <property name="studentName" value="Ashish"/>
+        <property name="studentAddress" value="Delhi"/>
+    </bean>
+
+    <bean id="Student2" class="org.example.Student">
+        <property name="studentId" value="457"/>
+        <property name="studentName" value="Subrat"/>
+        <property name="studentAddress" value="Lucknow"/>
+    </bean>
+
+
+
+</beans>

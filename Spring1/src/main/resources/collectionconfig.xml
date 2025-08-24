@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean class="Collection.Employee" id="Employee1">
+        <property name="name" value="Ashish"/>
+
+        <!--list connection inserted -->
+        <property name="phones">
+            <list>
+                <value>45875422</value>
+                <value>458795125</value>
+                <value>845525142</value>
+            </list>
+        </property>
+
+        <!--Set collection inserted-->
+        <property name="addresses">
+            <set>
+                <value>Delhi</value>
+                <value>Delhi</value>
+                <value>Hyderabad</value>
+                <value>Kanpur</value>
+            </set>
+        </property>
+
+        <!--Map Collection inserted-->
+        <property name="courses">
+            <map>
+                <entry key="java" value="2months"/>
+                <entry key="DSA" value="3months"/>
+                <entry key="python" value="3months"/>
+            </map>
+        </property>
+    </bean>
+
+</beans>
